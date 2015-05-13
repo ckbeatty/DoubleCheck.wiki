@@ -1,16 +1,16 @@
 ## Handle GET request from brower
 In the server file, you will need to add the following code to allow node to return the added javascript files. This is just a basic example and can easily be modified.
-`if (req.url === '/node_modules/DoubleCheck/register.js') { 
-       console.log("Serving register.js");
-       fs.readFile('./node_modules/DoubleCheck/register.js', function(err, page) { 
+`if (req.url === '/node_modules/DoubleCheck/register.js') {  
+       console.log("Serving register.js");  
+       fs.readFile('./node_modules/DoubleCheck/register.js', function(err, page) {  
          res.writeHead(200, {'Content-Type': 'text/javascript'}); 
-         //console.log("Page: " + page);
-         res.end(page); 
-       }); 
-     }
-     else if (req.url === '/node_modules/DoubleCheck/login.js') { 
-       console.log("Serving login.js");
-       fs.readFile('./node_modules/DoubleCheck/login.js', function(err, page) { 
+         //console.log("Page: " + page);  
+         res.end(page);  
+       });   
+     }  
+     else if (req.url === '/node_modules/DoubleCheck/login.js') {   
+       console.log("Serving login.js");  
+       fs.readFile('./node_modules/DoubleCheck/login.js', function(err, page) {   
          res.writeHead(200, {'Content-Type': 'text/javascript'}); 
          //console.log("Page: " + page);
          res.end(page); 

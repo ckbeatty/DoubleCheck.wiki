@@ -2,13 +2,13 @@
 The register.js page can be found in the node_modules/DoubleCheck/register.js. To link it in you own webpage, simply add this line of code:  
  `<script src= "$homelocation/node_modules/DoubleCheck/register.js></script>`  
  
-To gain functionality all password fields must be labeled with class= "password" button/input must have class= "button", lastly form must have class= "doubleCheckForm"  
+To gain functionality all password fields must be labeled with class= "password" button/input must have class= "button", lastly form must have class= "doubleCheckForm". The array that is created is called the "timesArray"
 
 ## Login Page Javascript  
 The login.js page can be found in the node_modules/DoubleCheck/login.js. To link it in you own webpage, simply add this line of code:  
     `<script src= "$homelocation/node_modules/DoubleCheck/login.js></script>`  
 
-To gain functionality all password fields must be labeled with class= "password" button/input must have class= "button", lastly form must have class= "doubleCheckForm". The array that is created is called the "timesArray"
+To gain functionality all password fields must be labeled with class= "password" button/input must have class= "button", lastly form must have class= "doubleCheckForm". The array that is created is called the "timesArray".
 
 ## createUser(string username, `POST.timesArray`, [callback])
 Will create the user in the DoubleCheck Database, callback will return 0 if successful, otherwise 1. The DoubleCheckArray will be added as the last item on your form that is labeled with "class=doubleCheckForm"
